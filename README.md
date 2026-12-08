@@ -10,7 +10,7 @@ To repozytorium zawiera kod źródłowy osobistej strony-portfolio.
 
 - HTML5 & CSS3 (Flexbox, Responsive Web Design)
 - JavaScript
--Github Pages
+- GitHub Pages
 
 ---
 
